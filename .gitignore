@@ -1,0 +1,31 @@
+# dependensi
+/vendor
+/node_modules
+
+# hasil build
+/public/build
+/public/hot
+
+# konfigurasi dan kredensial
+.env
+.env.backup
+.env.production
+/auth.json
+/storage/*.key
+
+# file upload pengguna dan data pelanggan
+/public/storage
+/public/uploads
+/storage/app/public/*
+/storage/app/private/*
+/storage/app/bengkel_data.json
+!/storage/app/public/.gitignore
+!/storage/app/private/.gitignore
+
+# log, cache, dan file editor
+*.log
+.phpunit.result.cache
+/.vscode
+/.idea
+AGENTS.md
+CLAUDE.md
