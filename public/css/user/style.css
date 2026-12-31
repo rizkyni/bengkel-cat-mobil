@@ -1,0 +1,646 @@
+/* Header halaman user */
+.user-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    padding-bottom: 1.25rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.user-head h1 {
+    font-weight: 800;
+    font-size: clamp(1.4rem, 2.5vw, 1.7rem);
+    letter-spacing: -0.02em;
+    margin: 0 0 0.25rem;
+}
+
+.user-head p {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 0;
+}
+
+.head-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    padding: 0.4rem 0.85rem;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   1. DAFTAR LAYANAN (user/layanan)
+   ========================================= */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+.service-card {
+    background: var(--card);
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    transition:
+        border-color 0.15s ease,
+        transform 0.15s ease;
+}
+
+.service-card:hover {
+    border-color: #f54f1b;
+    transform: translateY(-2px);
+}
+
+.service-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
+}
+
+.service-index {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: #f54f1b;
+}
+
+.service-card h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 0.45rem;
+}
+
+.service-desc {
+    font-size: 0.9rem;
+    color: var(--muted);
+    flex-grow: 1;
+    margin-bottom: 1.4rem;
+}
+
+.service-card-foot {
+    padding-top: 1rem;
+    border-top: 1px solid var(--line-soft);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.service-card-price {
+    min-width: 0;
+}
+
+.service-card-price small {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-bottom: 0.1rem;
+}
+
+.service-card-price strong {
+    display: block;
+    font-size: clamp(1.08rem, 1.4vw, 1.22rem);
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+}
+
+.service-card-foot .btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0.48rem 0.9rem;
+}
+
+/* =========================================
+   2. FORM PEMESANAN (user/pesan)
+   ========================================= */
+.form-section-title {
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #f54f1b;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--line-soft);
+    margin-bottom: 0.25rem;
+}
+
+.summary-card {
+    background: #1e223d;
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 1.65rem;
+    border: 1px solid #2e345c;
+    position: sticky;
+    top: 5.25rem;
+}
+
+.summary-kicker {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #e6d5b7;
+    margin-bottom: 0.25rem;
+}
+
+.summary-card h2 {
+    font-size: 1.18rem;
+    font-weight: 700;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(230, 213, 183, 0.22);
+}
+
+.summary-card dl {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.88rem;
+}
+
+.summary-card dt {
+    font-weight: 500;
+    color: #e6d5b7;
+}
+
+.summary-card dd {
+    margin: 0;
+    font-weight: 600;
+    text-align: right;
+    color: #ffffff;
+}
+
+.summary-total {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px dashed rgba(230, 213, 183, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.summary-total span {
+    font-size: 0.85rem;
+    color: #e6d5b7;
+}
+
+.summary-total strong {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.summary-card .btn-back {
+    display: block;
+    text-align: center;
+    margin-top: 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #e6d5b7;
+    text-decoration: none;
+}
+
+.summary-card .btn-back:hover {
+    color: #ffffff;
+}
+
+/* =========================================
+   3. KONFIRMASI PESANAN (user/konfirmasi)
+   ========================================= */
+.confirm-box {
+    max-width: 680px;
+    margin-inline: auto;
+    background: var(--card);
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.confirm-banner {
+    background: var(--accent-soft);
+    border-bottom: 1px solid var(--line);
+    padding: 0.85rem 1.5rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+
+.confirm-banner::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #f54f1b;
+    flex-shrink: 0;
+}
+
+.confirm-body {
+    padding: 1.75rem;
+}
+
+.confirm-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    margin-block: 1.25rem;
+}
+
+.confirm-group {
+    background: var(--bg);
+    border: 1px solid var(--line-soft);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+}
+
+.confirm-group-title {
+    font-size: 0.74rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #f54f1b;
+    margin-bottom: 0.75rem;
+}
+
+.confirm-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.88rem;
+    padding-block: 0.42rem;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.confirm-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.confirm-row span {
+    color: var(--muted);
+    flex-shrink: 0;
+}
+
+.confirm-row strong {
+    text-align: right;
+    word-break: break-word;
+}
+
+.confirm-total-bar {
+    background: #1e223d;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 1.1rem 1.35rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.confirm-total-bar span {
+    font-size: 0.88rem;
+    color: #e6d5b7;
+}
+
+.confirm-total-bar strong {
+    font-size: 1.35rem;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* =========================================
+   4. TIKET RESERVASI BERHASIL (user/berhasil)
+   ========================================= */
+.ticket-wrap {
+    max-width: 500px;
+    margin-inline: auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.ticket-top {
+    background: #1e223d;
+    color: #ffffff;
+    padding: 1.75rem 1.5rem 1.5rem;
+    text-align: center;
+}
+
+.ticket-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: rgba(245, 79, 27, 0.22);
+    border: 1px solid rgba(245, 79, 27, 0.5);
+    color: #ffffff;
+    padding: 0.22rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+}
+
+.ticket-top h1 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+}
+
+.ticket-top p {
+    font-size: 0.85rem;
+    color: #e6d5b7;
+    margin: 0;
+}
+
+.ticket-code {
+    background: var(--accent-soft);
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+    border-bottom: 2px dashed #e6d5b7;
+}
+
+.ticket-code small {
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.ticket-code strong {
+    font-size: 2.35rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #f54f1b;
+    line-height: 1.15;
+}
+
+.ticket-body {
+    padding: 1.5rem;
+}
+
+.ticket-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.55rem;
+    border-bottom: 1px solid var(--line-soft);
+    font-size: 0.9rem;
+}
+
+.ticket-detail:last-of-type {
+    border-bottom: 0;
+}
+
+.ticket-detail span {
+    color: var(--muted);
+    flex-shrink: 0;
+}
+
+.ticket-detail strong {
+    text-align: right;
+}
+
+.ticket-amount {
+    margin-top: 1rem;
+    padding: 0.95rem 1.1rem;
+    background: var(--bg);
+    border: 1px solid var(--line-soft);
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.ticket-amount span {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.ticket-amount strong {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+}
+
+/* =========================================
+   5. RIWAYAT ORDER (user/riwayat)
+   ========================================= */
+.history-card {
+    background: var(--card);
+    border: 1px solid var(--line-soft);
+    border-left: 4px solid #f54f1b;
+    border-radius: 12px;
+    padding: 1.35rem 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.history-card.selesai {
+    border-left-color: #1e223d;
+}
+
+[data-bs-theme="dark"] .history-card.selesai {
+    border-left-color: #e6d5b7;
+}
+
+.history-card.batal {
+    border-left-color: #b91c1c;
+    opacity: 0.85;
+}
+
+.history-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.history-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+.plat-pill {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    padding: 0.14rem 0.5rem;
+    border-radius: 5px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--text);
+}
+
+.order-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.26rem 0.7rem;
+    border-radius: 999px;
+}
+
+.order-status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.order-status.proses {
+    background: var(--accent-soft);
+    color: var(--text);
+}
+
+.order-status.proses::before {
+    background: #f54f1b;
+}
+
+.order-status.selesai {
+    background: #1e223d;
+    color: #e6d5b7;
+}
+
+.order-status.selesai::before {
+    background: #e6d5b7;
+}
+
+.order-status.batal {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.order-status.batal::before {
+    background: #dc2626;
+}
+
+.history-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS (Tablet & Mobile)
+   ========================================= */
+@media (max-width: 992px) {
+    .order-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-card {
+        position: static;
+    }
+
+    .order-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .user-head {
+        align-items: flex-start;
+    }
+
+    .confirm-banner {
+        padding: 0.75rem 1.15rem;
+    }
+
+    .confirm-body {
+        padding: 1.25rem;
+    }
+
+    .confirm-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .confirm-total-bar,
+    .ticket-amount {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.25rem;
+    }
+
+    .history-card {
+        padding: 1.1rem 1.15rem;
+    }
+
+    .order-info {
+        grid-template-columns: 1fr;
+    }
+
+    .history-actions .btn,
+    .history-actions form {
+        flex: 1 1 auto;
+    }
+
+    .history-actions form .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .service-card-foot {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .service-card-foot .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Penyesuaian kontras mode gelap */
+[data-bs-theme="dark"] .role-badge {
+    background: rgba(230, 213, 183, 0.16);
+    border: 1px solid rgba(230, 213, 183, 0.35);
+    color: #e6d5b7;
+}
+
+[data-bs-theme="dark"] .service-row:hover,
+[data-bs-theme="dark"] .tile:hover {
+    border-color: #f54f1b;
+}
+
+@media (max-width: 576px) {
+    .panel {
+        padding: 1.15rem;
+    }
+}

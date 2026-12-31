@@ -1,10 +1,9 @@
-{{-- Halaman login untuk admin dan user --}}
 <x-guest-layout>
-    <h2>Selamat datang</h2>
-    <p class="sub">Masuk untuk melanjutkan.</p>
+    <h2>Masuk ke akun</h2>
+    <p class="sub">Gunakan akun pelanggan atau admin bengkel Anda.</p>
 
     @if (session('status'))
-        <p>{{ session('status') }}</p>
+        <div class="status-info">{{ session('status') }}</div>
     @endif
     @if ($errors->any())
         <div class="galat">{{ $errors->first() }}</div>
@@ -13,10 +12,12 @@
     <form method="POST" action="{{ route('login') }}">
         @csrf
         <label for="email">Email</label>
-        <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus autocomplete="username">
+        <input id="email" type="email" name="email" value="{{ old('email') }}" placeholder="nama@email.com"
+            required autofocus autocomplete="username">
 
         <label for="password">Password</label>
-        <input id="password" type="password" name="password" required autocomplete="current-password">
+        <input id="password" type="password" name="password" placeholder="Masukkan password" required
+            autocomplete="current-password">
 
         <div class="row-opsi">
             <label><input type="checkbox" name="remember"> Ingat saya</label>
@@ -28,5 +29,5 @@
         <button type="submit">Masuk</button>
     </form>
 
-    <p class="daftar">Belum punya akun? <a href="{{ route('register') }}">Daftar</a></p>
+    <p class="daftar">Belum punya akun? <a href="{{ route('register') }}">Daftar sekarang</a></p>
 </x-guest-layout>

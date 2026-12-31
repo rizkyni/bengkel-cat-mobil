@@ -1,0 +1,208 @@
+/* Statistik Dashboard Admin */
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.stat-box {
+    background: var(--card);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    padding: 1.25rem 1.35rem;
+}
+
+.stat-box.highlight {
+    background: #1e223d;
+    border-color: #2e345c;
+    color: #ffffff;
+}
+
+.stat-box .stat-label {
+    display: block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+}
+
+.stat-box.highlight .stat-label {
+    color: #e6d5b7;
+}
+
+.stat-box .stat-value {
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.stat-box .stat-sub {
+    display: block;
+    font-size: 0.76rem;
+    color: var(--muted);
+    margin-top: 0.35rem;
+}
+
+.stat-box.highlight .stat-sub {
+    color: rgba(230, 213, 183, 0.8);
+}
+
+.slot-bar {
+    height: 6px;
+    background: rgba(230, 213, 183, 0.22);
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 0.65rem;
+}
+
+.slot-bar > span {
+    display: block;
+    height: 100%;
+    background: #f54f1b;
+    border-radius: 999px;
+}
+
+/* Header & Tabel Data Admin */
+.panel-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--line-soft);
+}
+
+.panel-head h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+.admin-table thead th {
+    background: var(--accent-soft);
+    color: var(--text);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.75rem 0.9rem;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 0.9rem;
+    border-bottom: 1px solid var(--line-soft);
+    vertical-align: middle;
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.admin-table tbody tr:hover {
+    background: rgba(230, 213, 183, 0.14);
+}
+
+.plat-tag {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 6px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    color: var(--text);
+}
+
+/* Badge Status Order */
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+}
+
+.status-pill::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.status-pill.proses {
+    background: var(--accent-soft);
+    color: var(--text);
+}
+
+.status-pill.proses::before {
+    background: #f54f1b;
+}
+
+.status-pill.selesai {
+    background: #1e223d;
+    color: #e6d5b7;
+}
+
+.status-pill.selesai::before {
+    background: #e6d5b7;
+}
+
+.status-pill.batal {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.status-pill.batal::before {
+    background: #dc2626;
+}
+
+.btn-sand {
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    color: var(--text);
+    font-weight: 600;
+    border-radius: 7px;
+}
+
+.btn-sand:hover {
+    background: #e6d5b7;
+    color: #1e223d;
+}
+
+@media (max-width: 992px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+.admin-table td:last-child {
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .admin-table thead th,
+    .admin-table tbody td {
+        padding: 0.7rem 0.75rem;
+    }
+}
